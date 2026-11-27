@@ -1,7 +1,7 @@
 # AI Prompts Sample Pack for Business
 
 **Sample work — created as a portfolio sample, not client work**
-Author: Ayesha Madni — BS IT
+Author: Ayesha Madni
 
 A sample pack of 10 ready-to-use business prompts for ChatGPT / Claude, made to show the style and quality of prompts I write. Each prompt is ready to copy — replace the parts in [brackets] with your own business details.
 
@@ -19,4 +19,4 @@ https://www.fiverr.com/ashu1239/write-custom-chatgpt-prompts-and-ai-prompts-for-
 Fiverr profile: https://www.fiverr.com/ashu1239
 
 *Sample work — created as a portfolio sample, not client work. No client, review, or earnings claims are made.*
-*Author: Ayesha Madni — BS IT*
+*Author: Ayesha Madni*
